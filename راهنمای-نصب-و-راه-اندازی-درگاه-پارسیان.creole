@@ -15,3 +15,7 @@ composer
 
   composer require mastercode724/parsian-ipg
 
+این کتابخانه، 
+ parsian-ipg 
+  و وابستگی‌های آن را در فهرست پروژه‌های شما نصب می‌کند. 
+
